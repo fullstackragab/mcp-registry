@@ -1,0 +1,21 @@
+name: contexthalis
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - memory
+    - projects
+    - remote
+about:
+  title: Contexthalis
+  description: Save project ideas, decisions and context, then recall them across AI conversations.
+  icon: https://raw.githubusercontent.com/fullstackragab/contexthalis-mcp/main/assets/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://contexthalis.com/mcp
+oauth:
+  - provider: contexthalis
+    secret: contexthalis.personal_access_token
+    env: CONTEXTHALIS_PERSONAL_ACCESS_TOKEN
